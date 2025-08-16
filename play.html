@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kids Pro — Play</title>
+  <meta name="theme-color" content="#071028">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-blue">
+  <div id="toasts" class="toasts"></div>
+  <header class="topbar">
+    <div class="brand"><a href="index.html" class="btn subtle">⬅ Menu</a><span>Kids Pro</span></div>
+    <div class="hud-right">
+      <div class="coins">🪙 <b id="coins">0</b></div>
+      <button id="btnMute" class="btn subtle">🔊</button>
+    </div>
+  </header>
+
+  <main class="page active">
+    <div class="hud">
+      <div>Mode: <b id="modeTxt">Color</b></div>
+      <div>Level: <b id="level">1</b></div>
+      <div>Time: <b id="time">0</b>s</div>
+      <div>Score: <b id="score">0</b></div>
+      <div>Best: <b id="best">0</b></div>
+    </div>
+    <div class="card playcard">
+      <div id="prompt" class="gradient">BLUE</div>
+      <div id="board" class="box"> </div>
+      <div id="feedback" class="feedback"></div>
+      <div class="actions">
+        <button id="btnNo" class="btn pill">❌ Not Match</button>
+        <button id="btnYes" class="btn pill primary">✅ Match</button>
+      </div>
+    </div>
+    <div class="row center"><button id="btnRestart" class="btn primary">🔁 Restart</button></div>
+  </main>
+
+  <footer class="footer"><small>Kids Pro — Game</small></footer>
+
+  <script src="play.js" defer></script>
+  <script>if('serviceWorker' in navigator){addEventListener('load',()=>navigator.serviceWorker.register('service-worker.js'))}</script>
+</body>
+</html>
